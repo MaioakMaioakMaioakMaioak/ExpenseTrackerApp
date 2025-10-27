@@ -1,0 +1,30 @@
+# backend/requirements.txt
+# Copy this content to your requirements.txt file
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# OCR & Image Processing
+easyocr==1.7.0
+opencv-python==4.9.0.80
+Pillow==10.2.0
+
+# Core dependencies
+numpy==1.26.3
+torch==2.1.2
+torchvision==0.16.2
+
+# Utilities
+python-dotenv==1.0.0
+
+# run api : "uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 "
+# http://localhost:8000/docs
+
+# pushing code to github
+# 1) cd backend
+# 2) venv\Scripts\activate
+# 3) git add .
+# 4) git commit -m "text"
+# 5) git push
