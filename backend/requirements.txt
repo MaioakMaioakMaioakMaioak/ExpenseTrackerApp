@@ -19,12 +19,12 @@ torchvision==0.16.2
 # Utilities
 python-dotenv==1.0.0
 
-# run api : "uvicorn app.main:app --reload --host 0.0.0.0 --port 8000 "
+# venv\Scripts\activate
+# run api : "uvicorn app.main:app --reload --host 0.0.0.0 --port 8000"
 # http://localhost:8000/docs
 
 # pushing code to github
-# 1) cd backend
-# 2) venv\Scripts\activate
-# 3) git add .
-# 4) git commit -m "text"
-# 5) git push
+# 1) cd backend 
+# 2) git add .
+# 3) git commit -m "text"
+# 4) git push origin main
